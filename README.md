@@ -1,7 +1,7 @@
 <p align="center"><img src="banner.svg" alt="Prakhar Tandon, cybersecurity and software engineering student at VIT Vellore" width="100%"></p>
 
 <p align="center">
-  <a href="https://prakhar-1611.github.io"><img src="https://img.shields.io/badge/Portfolio-6e40c9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
+  <a href="https://prakhar-1611.github.io/drive/"><img src="https://img.shields.io/badge/Portfolio-6e40c9?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/prakhar-tandon-01907b313"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:prakhartandon2936@gmail.com"><img src="https://img.shields.io/badge/Email-3fb950?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
